@@ -1,0 +1,201 @@
+========================================
+REVIEW CV — VỊ TRÍ: TRỢ LÝ SỐ & AI
+Ngày review: 29/06/2026
+Tổng số CV: 6 (5 đọc được / 1 không đọc được — PDF scan ảnh)
+========================================
+
+CV 1 — NHỰT. PHẠM MINH
+nhutpm7777@gmail.com | 097 223 6969 | Phú Nhuận, HCM
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Rất mạnh — đang là Tech Lead / AI Engineer tại Ton Group (11/2025-nay): xây dựng RAG pipelines, AI agents, tool-calling, prompt orchestration, LangChain-style workflows, vector search, embedding, reranking — tất cả đều production-grade.
+- Tự xây Bumbee Studio: AI automation platform, Gateway Hub architecture, MCP-style integration — đây là cấp độ tư duy AI-First rất cao.
+- Fine-tuned BERT, HuggingFace transformers, OpenAI API — ứng dụng thực tế, không chỉ học lý thuyết.
+
+Tín hiệu gắn bó lâu dài:
+- CỜ ĐỎ: Lịch sử job rất ngắn — IPBase 9 tháng (02-11/2025), Power English 12 tháng, Starfruit 12 tháng, BitDance 7 tháng, Barcode 6 tháng. Không có nơi nào gắn bó quá 1 năm.
+- Định hướng dài hạn ghi "Become Technical Architect/Lead Backend Engineer, build global AI-driven SaaS" — không phải định hướng Ops/Business Assistant.
+
+Điểm cộng:
+- Nền tảng business rộng: BA tại UEH, Account Manager tại FPT IS và Viettel — hiểu được cả 2 phía technical lẫn business.
+- Kinh nghiệm thực chiến AI production thực sự hiếm ở thị trường.
+- NHƯNG: Mức lương JD 5-10M/tháng gần như chắc chắn không phù hợp với level hiện tại của ứng viên.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Tech Lead AI Engineer 10+ năm, đang xây RAG/AI agents production tại Ton Group — tư duy AI-First rất mạnh, hiểu cả ops lẫn business.
+- Lịch sử job ngắn (không nơi nào quá 12 tháng) — cần làm rõ lý do chuyển việc liên tục và mức lương kỳ vọng.
+- Định hướng là Technical Architect/SaaS toàn cầu — khả năng cao không phù hợp với vai trò Trợ lý Số & AI hỗ trợ CEO.
+→ Cần điền form để làm rõ (lý do apply vị trí này, kỳ vọng lương, định hướng thực sự)
+
+----------------------------------------
+
+CV 2 — NGUYỄN NHẤT MINH
+nhatminh122004@gmail.com | 0564244786 | Q.10, HCM
+SV HUFLIT — Công nghệ Thông tin (Chuyên ngành Phần mềm) | 2022-nay
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Có — dùng AI thực tế: ChatGPT tạo kịch bản học, Capcut/VEO3 sản xuất video học AI, AI phân tích tiến độ học viên tại Sela Holdings.
+- Chứng chỉ: Video Editing, Google Analytics (Basic + Advanced + 360) — học nhanh, chủ động học tool mới.
+- Nghiên cứu blockchain/DeFi/GameFi tại FADA — tư duy học công nghệ mới có hệ thống.
+- Mức AI: ứng dụng công cụ AI sẵn có, chưa build workflow/automation từ đầu.
+
+Tín hiệu gắn bó lâu dài:
+- Mạnh — mục tiêu viết rõ: "muốn học hỏi tư duy hệ thống, AI-first và Business Operations để tạo ra giá trị lâu dài cho tổ chức" — match trực tiếp với JD.
+- Có kinh nghiệm vận hành thực tế tại Viện Nghiên cứu: quản trị hệ thống CNTT, vận hành lớp học trực tuyến, quản lý website/fanpage — tư duy Digital Ops phù hợp.
+
+Điểm cộng:
+- Biết làm nhiều thứ cùng lúc: IT ops + content + analytics + hỗ trợ sự kiện — phù hợp với vai trò đa nhiệm của Trợ lý số.
+- Còn đang học (2022-nay) — khả năng làm part-time hoặc intern trước khi full-time.
+- Cần làm rõ: mức độ tự xây flow/automation, kinh nghiệm data thực tế ngoài analytics cơ bản.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- SV CNTT HUFLIT, có kinh nghiệm vận hành hệ thống IT + nội dung AI tại 2 tổ chức — tư duy Digital Ops phù hợp với JD.
+- Dùng AI thực tế (ChatGPT, Capcut/VEO3, AI analytics) vào công việc, không chỉ học lý thuyết — tín hiệu AI-first cơ bản.
+- Mục tiêu nghề nghiệp match rõ với vai trò: muốn học hệ thống, AI-first, Business Ops dài hạn.
+→ Cần điền form để làm rõ (có thể làm full-time không hay chỉ part-time? Kinh nghiệm tự build automation/flow thực tế?)
+
+----------------------------------------
+
+CV 3 — NGUYỄN PHƯỚC AN
+phuoc147896325@gmail.com | +84-703385840 | HCM
+SV HUFLIT — Khoa học Dữ liệu | GPA 3.32/4 | 2022-2026
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Mạnh về kỹ thuật Data/ML: Customer Churn Prediction (XGBoost + SHAP + Streamlit dashboard), Computer Vision (VGG16 Transfer Learning), Air Quality Forecasting (Random Forest + Cassandra + Streamlit).
+- Build dashboard thực tế deploy lên Streamlit Cloud, quản lý code bằng GitHub — tư duy end-to-end từ data đến sản phẩm.
+- Tự học và triển khai dự án hoàn chỉnh — tín hiệu học nhanh, chủ động.
+
+Tín hiệu gắn bó lâu dài:
+- Mờ — không đề cập định hướng dài hạn với APlus. CV thiếu phần mục tiêu nghề nghiệp hoặc lý do apply.
+- Kinh nghiệm thực tập ngắn (2 tháng IT support tại Đại Dương) — chủ yếu là hardware/network support, không liên quan ops doanh nghiệp.
+
+Điểm cộng:
+- Kỹ năng data visualization mạnh (Plotly, Streamlit) — có thể xây dashboard vận hành.
+- GPA 3.32/4 — học tốt, nền tảng vững.
+- Điểm trừ: Không có tín hiệu quan tâm vận hành doanh nghiệp, Salesforce, flow/process. Thiên hoàn toàn về Data Science/ML thuần kỹ thuật.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- SV Data Science HUFLIT, build dự án ML end-to-end thực tế (churn prediction, air quality, computer vision) — tư duy dữ liệu và dashboard tốt.
+- Kỹ năng visualization + Streamlit có thể ứng dụng vào dashboard vận hành, nhưng chưa có kinh nghiệm business ops hoặc quy trình doanh nghiệp.
+- Thiếu tín hiệu quan tâm vận hành / hệ thống hóa — chưa rõ có muốn làm ops hay chỉ muốn làm Data Science thuần túy.
+→ Cần điền form để làm rõ (có quan tâm vận hành doanh nghiệp không? Kỳ vọng công việc cụ thể là gì?)
+
+----------------------------------------
+
+CV 4 — NGÔ HÀ GIANG
+hagiang6638@gmail.com | 0964029238 | Bà Điểm, HCM | 15/12/2003
+SV ĐH FPT HCM — Trí tuệ Nhân tạo | GPA 7.86 | Dự kiến tốt nghiệp 2026
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Rất mạnh về kỹ thuật AI: NLP (RNN, LSTM, Transformer, HuggingFace), Computer Vision (CNN, OpenCV, FSTEM Raspberry), Low-Light Enhancement (GAN, URetinexNet).
+- Chứng chỉ liên tục: Deep Learning Specialization, NLP Specialization (2024), IBM AI Engineering Professional (2025) — học chủ động, không chờ trường dạy.
+- 5 dự án kỹ thuật AI thực tế với nhiều kiến trúc khác nhau — năng lực kỹ thuật AI cao.
+
+Tín hiệu gắn bó lâu dài:
+- Yếu — mục tiêu ghi rõ "phát triển sự nghiệp ở vị trí AI Engineer, xây dựng hệ thống/mô hình AI thực tế" — định hướng thuần kỹ thuật.
+- Không đề cập bất kỳ tín hiệu nào về vận hành, hỗ trợ CEO, hoặc business ops.
+
+Điểm cộng:
+- Kỹ thuật AI mạnh nhất trong batch hôm nay.
+- Tiếng Anh đọc hiểu tốt.
+
+Điểm trừ:
+- JD ghi rõ "Định hướng thuần kỹ thuật, không quan tâm vận hành doanh nghiệp" là TÍN HIỆU TRỪ — ứng viên này match đúng mô tả đó.
+- Không có kinh nghiệm làm việc thực tế (chỉ projects + CLB).
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- SV AI FPT, kỹ thuật AI rất mạnh (NLP, CV, Deep Learning, Raspberry Pi IoT) — chứng chỉ liên tục, học chủ động.
+- Mục tiêu và toàn bộ CV hướng về AI Engineer thuần kỹ thuật — không có tín hiệu quan tâm business ops, vận hành, hoặc hỗ trợ CEO.
+- Không phù hợp với vai trò Trợ lý Số & AI theo định nghĩa của JD APlus.
+→ Không phù hợp
+
+----------------------------------------
+
+CV 5 — TRẦN TIẾN ĐẠT
+11a2trantiendat@gmail.com | +84 0365405525 | Di An, HCM
+SV UIT — Computer Science | GPA 8.3/10 | Năm 3 (Expected 11/2026) | TOEIC 660
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Rất mạnh và thực chiến: EzPaper (full-stack web app + RAG + paper chatbot + OpenAI API + Docker + Redis) — đây là sản phẩm hoàn chỉnh, không phải toy project.
+- Groq Chatbot: RAG pipeline + persistent memory + SQLite + streaming — biết build AI product end-to-end.
+- Chứng chỉ: NVIDIA AI Anomaly Detection, Gemini Certified Educator (Google), Python Bootcamp — đa dạng, chủ động học.
+- Tư duy hệ thống rõ: "Designed a modular project architecture with separated components" — biết tổ chức code có cấu trúc.
+
+Tín hiệu gắn bó lâu dài:
+- Chưa rõ với APlus cụ thể, nhưng profile cho thấy người tự drive mạnh: tự build nhiều sản phẩm hoàn chỉnh, học nhiều tool mới (Docker, Redis, OpenAI, Groq, Swin Transformer, SAM2) — tín hiệu người chủ động cao.
+- Tư duy product ownership: EzPaper build từ đầu đến deploy, có cả authentication, RBAC, testing — không chỉ làm feature đơn lẻ.
+
+Điểm cộng:
+- GPA 8.3/10 tại UIT — nền tảng CS vững.
+- TOEIC 660 — đủ để làm việc với tài liệu tiếng Anh.
+- Tư duy full-stack + AI + system design — phù hợp nhất trong batch với vai trò vận hành & tự động hóa.
+- Biết Docker, Redis, FastAPI, Next.js, PostgreSQL — có thể tự deploy và maintain tool nhỏ không cần IT support.
+- Chứng chỉ Gemini Educator (Google) — có tư duy ứng dụng AI vào công việc thực tế, không chỉ code.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- SV UIT năm 3, GPA 8.3, tự build sản phẩm AI hoàn chỉnh (EzPaper: RAG + chatbot + full-stack deploy) — tư duy AI-first + hệ thống rõ nhất trong batch hôm nay.
+- Nhiều dự án thực chiến đa dạng (AI, full-stack, data, CV) với deployment thực tế — không phải học lý thuyết suông.
+- Chứng chỉ NVIDIA, Gemini Educator, Docker/Redis trong production — học nhanh, chủ động, không chờ ai dạy.
+→ Phù hợp
+
+----------------------------------------
+
+CV 6 — VÕ XUÂN ĐẠT
+vxdat13@gmail.com | 0338974114 | GitHub: DatVX02
+SV (ngành không ghi rõ) — Software Developer | Thực tập tại Amazing Tech (04-08/2024)
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Yếu — không có tín hiệu AI trực tiếp trong toàn bộ CV. Chỉ duy nhất một lần đề cập "collaborated with backend and AI, IoT teams" trong dự án Smart Parking — đây là phối hợp với người khác, không phải bản thân làm AI.
+- Không nhắc đến bất kỳ AI tool nào (ChatGPT, Gemini, Copilot...) trong công việc hoặc dự án.
+- Không có chứng chỉ AI. Tín hiệu học nhanh có — nhiều tech stack (ReactJS, React Native, Node.js, Firebase, PayOS, webhook) nhưng tất cả đều là web/mobile development.
+
+Tín hiệu gắn bó lâu dài:
+- Mờ — Objective tập trung vào "strengthening full-stack development skills" — định hướng thuần kỹ thuật web/mobile developer.
+- Có hoạt động Vice-President tổ chức sự kiện (03/2022-05/2023) — tín hiệu soft skill tổ chức nhỏ, nhưng không liên quan.
+- Không đề cập bất kỳ tín hiệu nào về ops, automation, hoặc hỗ trợ vận hành doanh nghiệp.
+
+Điểm cộng:
+- Kinh nghiệm payment integration thực tế (PayOS + webhook + QR code) — hiểu flow giao dịch end-to-end.
+- Có làm manual testing (Postman, Swagger, Excel) — tư duy QA, kiểm soát chất lượng.
+- Biết nhiều deployment tool: Vercel, Railway, Render, Firebase, Supabase, Linux Ubuntu — không phụ thuộc IT support.
+- Làm được cả frontend lẫn backend — linh hoạt.
+
+Điểm trừ:
+- Không có tín hiệu AI-first — đây là yêu cầu BẮT BUỘC của vị trí.
+- Định hướng Software Developer thuần kỹ thuật web/mobile — không phải Ops/AI Assistant.
+- Không có kinh nghiệm data analysis, dashboard, automation, hay hệ thống hóa quy trình.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Full-stack developer ReactJS/React Native/Node.js, có thực tập và nhiều dự án end-to-end thực tế (payment, authentication, webhook) — nền tảng kỹ thuật web ổn.
+- Toàn bộ CV không có tín hiệu AI-first: không dùng AI tool nào, không có chứng chỉ AI, không có project AI — thiếu yêu cầu BẮT BUỘC của vị trí.
+- Định hướng Software Developer, không phải Ops/AI Assistant — không match với vai trò Trợ lý Số & AI tại APlus.
+→ Không phù hợp
+
+========================================
+TÓM TẮT BATCH 29/06/2026 — TRỢ LÝ SỐ & AI
+========================================
+
+Phù hợp (mời phỏng vấn):
+  → TRẦN TIẾN ĐẠT — tư duy AI-first + hệ thống mạnh nhất batch, sản phẩm thực chiến
+
+Cần điền form làm rõ:
+  → NHỰT. PHẠM MINH — quá senior, cần xác nhận kỳ vọng lương + lý do apply + lịch sử job ngắn
+  → NGUYỄN NHẤT MINH — tín hiệu ops phù hợp nhưng cần xác nhận full-time và khả năng tự build
+  → NGUYỄN PHƯỚC AN — kỹ năng data tốt nhưng chưa rõ có muốn làm ops không
+
+Không phù hợp:
+  → NGÔ HÀ GIANG — định hướng AI Engineer thuần kỹ thuật, không có tín hiệu ops/business
+  → VÕ XUÂN ĐẠT — Software Developer web/mobile, không có tín hiệu AI-first (yêu cầu BẮT BUỘC)
+========================================

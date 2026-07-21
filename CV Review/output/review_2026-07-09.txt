@@ -1,0 +1,57 @@
+========================================
+REVIEW CV — VỊ TRÍ: TRỢ LÝ SỐ & AI CHO CEO
+Ngày review: 09/07/2026
+Tổng số CV: 1
+========================================
+
+
+CV 1 — PHẠM VĂN TIẾN
+Nguồn: CV trực tiếp | Email: pvtienlamk@gmail.com | SĐT: 070 406 9927
+LinkedIn: linkedin.com/in/vtienph | Địa chỉ: TP.HCM
+Trường: ĐH Công nghệ TP.HCM (HUTECH) — Kỹ sư CNTT (Software Engineer) | GPA 3.43 | 2021–2025
+Chức danh hiện tại: AI Engineer (từng là AI Development Lead)
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Cực mạnh và là AI vào việc thật, không phải dùng cho vui — đúng tín hiệu cộng số 1 của JD.
+  * Xây và tích hợp AI Agent (Wiki AI) vào nền tảng nội bộ + MS Teams để tự động hóa workflow cho HR, Sales, Business (Mebisoft) — trùng khớp trực tiếp mảng "Tuyển dụng bằng AI" và "Vận hành & hệ thống hóa" của JD.
+  * Text-to-SQL AI Agent cho từng phòng ban tự truy vấn dữ liệu và sinh business insight — khớp mảng "Tổ chức dữ liệu".
+  * Tự động hóa code review, PR summary, CI/CD tracking; xây trung tâm dữ liệu - tri thức nội bộ (DAT) — đúng tinh thần "biến đống hỗn độn thành hệ thống có tổ chức".
+  * Dùng AI coding assistant hằng ngày (Claude Code, Gemini) — adoption AI tool ở mức cao.
+- Nền tảng kỹ thuật rất sâu: Computer Vision, RAG, LLM/AI Agents, đủ dải từ training → deploy (Docker, AWS/Azure, vLLM, FastAPI). Chủ động cập nhật công nghệ mới liên tục (Agentic AI).
+- Tư duy hệ thống/logic mạnh (Architectural Mindset, làm việc với yêu cầu mơ hồ) — đúng yêu cầu cốt lõi JD "tư duy logic, hệ thống".
+
+Tín hiệu gắn bó lâu dài:
+- CỜ VÀNG lớn — lịch sử việc làm là chuỗi stint rất ngắn, liên tục nhảy:
+  Bitto (TTS, 04–07/2025, ~4th) → ACACY (08–10/2025, ~3th) → Mebisoft AI Lead (11/2025–04/2026, ~6th) → Freelance (05/2026–nay).
+  Chưa nơi nào giữ quá 6 tháng. Rủi ro retention cao, cần làm rõ trực tiếp.
+- Hiện đang Freelance / theo đuổi startup riêng (PODFlow — Top 10 Hackathon, đang được ươm tạo DNES 2026). Cần xác nhận mức độ sẵn sàng cam kết fulltime, không phải xem A Plus là bến đỗ tạm.
+- Mâu thuẫn định hướng cần làm rõ: SUMMARY trong CV ghi mục tiêu là "Team Lead / AI Solutions Engineer" (đường kỹ thuật thuần), nhưng Thư ứng tuyển lại khẳng định không muốn làm "kỹ sư thuần kỹ thuật" mà muốn đi sâu vận hành/ops. Cần kiểm chứng đâu là động lực thật.
+
+Điểm cộng:
+- Tư duy kết nối nghiệp vụ ↔ kỹ thuật: thường làm việc với BA, thậm chí thay BA làm việc trực tiếp với khách hàng — khớp đúng yêu cầu cốt lõi JD và tín hiệu cộng "có tư duy BA".
+- Kinh nghiệm đồng hành cùng quản lý cấp cao (Mebisoft) xây quy trình vận hành/quản lý/tuyển dụng — sát bối cảnh "đồng hành trực tiếp CEO + Team 0".
+- Đã tự xây flow/dashboard/automation thực tế (nhiều dự án) — đúng tín hiệu cộng JD.
+- Tinh thần startup/chủ động: PODFlow Top 10, ươm tạo DNES, giải HDBank Hackathon 2023, Expert Challenge 2022.
+- Thư ứng tuyển cho thấy đã đọc kỹ JD, hiểu bối cảnh xuất khẩu B2B (Sales–Cung ứng–KCS–Logistics) và tự nhận sẵn sàng nhận mảng việc cụ thể.
+
+Điểm cần làm rõ (quan trọng):
+- LỆCH KỲ VỌNG LƯƠNG / OVERQUALIFIED: JD 5–10 triệu, ứng viên là AI Engineer / từng AI Lead — rủi ro kỳ vọng lương cao hơn khung nhiều. Đây là câu hỏi bắt buộc trước khi mời.
+- Thật sự muốn làm Ops/Trợ lý hay chỉ tìm chỗ dừng chân trong lúc chạy startup riêng? (liên quan cả retention lẫn động lực).
+- Tiếng Anh B1 (VSTEP) — bối cảnh B2B quốc tế có thể cần cao hơn, nên xác nhận.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+* Hồ sơ AI mạnh nhất trong nhóm cho vị trí này: từng AI Development Lead, đã đưa AI Agent vào việc thật (tự động hóa workflow HR/Sales/Business, Text-to-SQL, trung tâm tri thức nội bộ) — đúng tinh thần "AI là cộng sự không biết mệt" của JD.
+* Có tư duy nghiệp vụ (làm việc/thay BA với khách hàng) + kinh nghiệm đồng hành quản lý cấp cao xây quy trình vận hành/tuyển dụng — khớp trực tiếp vai trò Trợ lý Số & AI cho CEO.
+* Cần làm rõ 3 điểm trước khi mời: (1) kỳ vọng lương so với khung 5–10 triệu (ứng viên có thể overqualified); (2) mức độ cam kết fulltime/lâu dài khi đang chạy startup riêng và lịch sử việc làm toàn stint ngắn <6 tháng; (3) động lực thật là Ops hay đường kỹ thuật thuần (CV summary và thư ứng tuyển đang lệch nhau).
+→ Cần điền form để làm rõ (ưu tiên cao — hồ sơ tiềm năng, nhưng phải chốt lương + cam kết + định hướng ops trước khi phỏng vấn)
+
+
+========================================
+TÓM TẮT BATCH 09/07/2026 — TRỢ LÝ SỐ & AI CHO CEO
+========================================
+
+Cần điền form để làm rõ (1):
+  → PHẠM VĂN TIẾN — hồ sơ AI mạnh nhất, đã đưa AI Agent vào việc thật và có tư duy nghiệp vụ + kinh nghiệm đồng hành quản lý cấp cao. Nhưng phải làm rõ trước khi mời: kỳ vọng lương (overqualified vs khung 5–10 triệu), mức độ cam kết lâu dài (đang chạy startup riêng, lịch sử toàn stint <6 tháng), và động lực thật là ops hay kỹ thuật thuần.
+========================================

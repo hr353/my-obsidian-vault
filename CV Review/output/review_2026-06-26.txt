@@ -1,0 +1,99 @@
+REVIEW CV — 26/06/2026
+==============================================
+VỊ TRÍ: Trợ lý số & AI cho CEO
+==============================================
+
+LƯU Ý: File 91c09d772221655a2bdfcece0be02181.pdf bị lỗi (không phải PDF hợp lệ), không đọc được — cần kiểm tra lại file gốc.
+
+──────────────────────────────────────────────
+CV 1 — NGUYỄN THÀNH LUÂN
+──────────────────────────────────────────────
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- CÓ nhưng ở mức học thuật: xây model ResNet50 với PyTorch đạt 85-90% accuracy trên Kaggle/Google Colab — đây là ML academic project, chưa phải ứng dụng thực tế
+- Tự nhận "Python (basic ML implementation)" — trung thực, biết mình đang ở đâu
+- Tự đặt title "AI Engineer Intern" nhưng thực ra chưa có internship thực sự, toàn bộ là project trường
+- TOEIC 610 — tiếng Anh đọc tài liệu kỹ thuật tốt, giao tiếp được
+- Có dùng Kaggle và Google Colab — học đúng kênh, quen môi trường data
+
+Tín hiệu gắn bó lâu dài:
+- Mục tiêu: "seeking an internship" — đang tìm thực tập, chưa sẵn sàng full-time
+- Có đề cập "contributing to both technical and business processes" — tín hiệu nhỏ về hứng thú với business, không chỉ thuần kỹ thuật
+- Chưa có kinh nghiệm làm việc thực tế ngoài trường
+
+Điểm cộng:
+- GPA 3.0/4.0 (~7.5/10), loại Giỏi tại ĐH Công nghiệp — học ổn
+- TOEIC 610 — tốt so với mặt bằng
+- Java OOP + SQL Server + Python → nền tảng lập trình đa ngôn ngữ
+- Project quản lý rạp chiếu phim (Java/JDBC) cho thấy biết xây hệ thống có CRUD, quản lý dữ liệu
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- CNTT ĐH Công nghiệp, GPA 3.0/4.0, TOEIC 610, có project ML học thuật (ResNet50/PyTorch)
+- Chưa có kinh nghiệm thực tế, AI ở mức academic (Kaggle/Colab), đang tìm internship
+- Mục tiêu đề cập "business processes" — nhỏ nhưng tích cực, cần hỏi thêm
+→ Cần điền form để làm rõ (hỏi: bạn đã thử dùng AI tools như ChatGPT/Gemini để giải quyết bài toán thực tế chưa, không phải học thuật? Bạn có hứng thú với vận hành doanh nghiệp/quy trình ops không hay chủ yếu muốn làm ML/AI kỹ thuật?)
+
+
+──────────────────────────────────────────────
+CV 2 — VÕ CÔNG HIẾU
+──────────────────────────────────────────────
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- MẠNH NHẤT trong tất cả CV đã review từ đầu đến nay — không phải dùng AI tools, mà đã làm việc với LLMs trong môi trường production thực tế
+- TMA Solutions (7/2025 - 1/2026): fine-tune LLMs với LangChain + Gemini, thiết kế semantic caching giảm API calls 40%, latency từ 6.1s xuống 3.1s, tăng throughput 35% — đây là tối ưu hóa hệ thống AI thực sự, không phải làm cho vui
+- Giải nhì NCKH ĐH Công nghiệp, top 2/25 đội — được hội đồng học thuật công nhận
+- Project Fruit Classification: tự thu thập dataset thực tế, so sánh 4 model (MobileNet, ResNet50, VGG16, EfficientNet), đạt 94.6% accuracy — tư duy thực nghiệm, không chỉ follow tutorial
+- LangChain trong skills — biết orchestrate LLMs vào hệ thống thực, không chỉ gọi ChatGPT
+
+Tín hiệu gắn bó lâu dài:
+- Mục tiêu: "build, optimize, and scale practical AI products" — thuần AI Engineer, hướng về sản phẩm kỹ thuật
+- Không đề cập Salesforce, Zapier, Make, Notion, quy trình vận hành doanh nghiệp
+- Định hướng AI/Backend Engineer rõ ràng — giống pattern của Nguyễn Trung Tín hôm qua
+
+Điểm cộng:
+- Kinh nghiệm production LLM thực tế tại TMA — rất ít sinh viên năm cuối có được điều này
+- Hiểu LLMs ở tầng kỹ thuật sâu (fine-tuning, semantic caching, latency optimization) — không chỉ gọi API
+- Frameworks đa dạng: PyTorch, Keras, TensorFlow, OpenCV, LangChain — không bị lock vào một stack
+- Google Cloud Storage, Git/Gitlab — quen với môi trường làm việc chuyên nghiệp
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Internship thực tế tại TMA Solutions: fine-tune LLMs, tối ưu latency/throughput hệ thống AI production — kỹ thuật AI sâu và thực tế nhất trong tất cả CV đã xem
+- Giải nhì NCKH top 2/25, project Fruit Classification 94.6% accuracy, chatbot BLEU 0.62 — có chiều sâu kỹ thuật lẫn thành tích học thuật
+- Định hướng thuần AI/Backend Engineer, chưa có tín hiệu hứng thú vận hành doanh nghiệp hoặc ops
+→ Cần điền form để làm rõ (hỏi: bạn có hứng thú với việc dùng AI để giải bài toán vận hành doanh nghiệp — quy trình, dữ liệu khách hàng, tự động hóa nội bộ — không chỉ xây AI product kỹ thuật? Bạn có sẵn sàng làm việc trực tiếp với CEO và team ops không?)
+
+
+──────────────────────────────────────────────
+CV 3 — LƯƠNG HÙNG TẤN
+──────────────────────────────────────────────
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- MẠNH VÀ ĐÚNG TRỌNG TÂM NHẤT trong tất cả CV đã review: không chỉ biết AI mà biết dùng AI + automation để giải bài toán vận hành thực tế
+- N8N thực tế trong công việc intern: xây hệ thống tự động hóa tuyển dụng sync Google Sheets → WhatsApp/Facebook/Zalo — đây chính xác là loại automation JD đang tìm (JD đề cập Zapier/Make, n8n là tương đương hoặc mạnh hơn)
+- Google Apps Script để tự động hóa Google Workspace — đúng y chang những gì JD liệt kê
+- Gemini API tích hợp thực tế: AI-Powered CMS cho content team (không phải dùng cho vui) và AI shopping assistant trong e-commerce
+- Summary tự viết trùng gần như hoàn toàn với JD: "eliminate manual tasks", "optimize workflows across internal departments", "simple, effective, and easily maintainable"
+
+Tín hiệu gắn bó lâu dài:
+- Định hướng rõ là Automation Engineer, không phải thuần kỹ thuật — đã tự chọn hướng đi này từ đầu
+- Đã làm việc trực tiếp với HR và Marketing để thu thập yêu cầu và đề xuất giải pháp — hiểu cả hai phía kỹ thuật và vận hành
+- "Received, categorized, and resolved IT support requests via Helpdesk" — có tư duy hỗ trợ vận hành nội bộ
+- Đã viết documentation kỹ thuật và training non-technical users — kỹ năng hiếm, rất cần cho vai trò trợ lý số
+
+Điểm cộng:
+- CV đầu tiên trong tất cả ứng viên đã review có N8N thực tế — automation workflow tool đúng với những gì JD mô tả
+- Đã deploy hệ thống thực tế (Docker, AWS EC2, Vercel) — không chỉ làm demo
+- Tư duy "avoid over-engineering, easy to maintain" — phù hợp với môi trường công ty vừa, cần giải pháp bền vững
+- Có 2 internship ngắn hạn nhưng đều có output cụ thể, đo lường được
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Intern Automation Engineer thực tế: dùng N8N + Google Apps Script xây automation workflows cho HR/Marketing, training non-technical users — đúng nhất với vai trò Trợ lý số trong tất cả CV đã review
+- Đã tích hợp Gemini API vào sản phẩm thực (CMS, e-commerce) và deploy production (Docker/AWS) — AI ứng dụng thực tế, không phải thử nghiệm
+- Định hướng Automation Engineer, tư duy ops + AI rõ ràng, đã làm việc trực tiếp với các phòng ban nội bộ
+→ Phù hợp

@@ -1,0 +1,123 @@
+REVIEW CV — 25/06/2026
+==============================================
+VỊ TRÍ: MT – B2B Sales, Salesforce & AI Support
+==============================================
+
+──────────────────────────────────────────────
+CV 1 — TRẦN NGỌC TRÀ VY
+──────────────────────────────────────────────
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- KHÔNG có tín hiệu AI tools nào trong CV (không đề cập ChatGPT, Gemini, hay bất kỳ công cụ AI nào)
+- Chứng chỉ "Ứng dụng CNTT cơ bản" (2026) và "Thương hiệu số" (2025) cho thấy có tiếp cận số hóa nhưng còn rất bề mặt
+- Có chứng chỉ tư duy phản biện — tín hiệu nhỏ về khả năng học hỏi có cấu trúc
+
+Tín hiệu gắn bó lâu dài:
+- Mục tiêu nghề nghiệp: muốn trở thành "nhân viên xuất nhập khẩu chuyên nghiệp" → lệch so với định hướng Sales B2B AI Support
+- Đã làm tại FIGO GROUP gần 1 năm (8/2024–6/2025) và đạt kết quả tốt — có khả năng bám việc
+- Hiện đang làm part-time tại trung tâm tiếng Anh → chưa rõ có sẵn sàng chuyển hướng không
+
+Điểm cộng:
+- Kinh nghiệm B2B Sales thực tế tại FIGO: mở rộng khách hàng OEM/ODM, Private Label — gần nhất với yêu cầu JD
+- Đạt "Nhân viên xuất sắc nhất 2024", vượt 15% KPI Q1 và Q2 — có kết quả đo lường được
+- IELTS 5.5 — đủ để đọc email quốc tế cơ bản, có thể cải thiện được
+- Ngành QTKD chuỗi cung ứng — hiểu quy trình đơn hàng, phối hợp bộ phận
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Có kinh nghiệm B2B Sales thực tế (FIGO GROUP - thực phẩm OEM/ODM), vượt KPI 15% và đạt danh hiệu xuất sắc năm 2024
+- IELTS 5.5, ngành XNK/chuỗi cung ứng — nền tảng phù hợp cho Sales quốc tế
+- Không có tín hiệu AI tools, định hướng nghề nghiệp hướng về XNK thuần túy, chưa thấy tư duy số/hệ thống dữ liệu
+→ Cần điền form để làm rõ (hỏi: bạn đã dùng AI tools nào trong công việc chưa? Bạn có hứng thú với Salesforce/CRM không?)
+
+
+──────────────────────────────────────────────
+CV 2 — NGUYỄN HỮU HẠNH
+──────────────────────────────────────────────
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- KHÔNG có bất kỳ đề cập nào về AI tools, công cụ số, hay tư duy hệ thống
+- Không có chứng chỉ, không có hoạt động học tập nào được đề cập ngoài bằng QTKD
+
+Tín hiệu gắn bó lâu dài:
+- Tuyên bố muốn "phát triển lâu dài trong lĩnh vực Sale Logistics" — lệch hoàn toàn với vị trí B2B Sales AI Support
+- Lịch sử công việc nhảy nhiều ngành: xe hơi (ISUZU) → BĐS (An Gia) → thời trang Livestream (GAO) — chưa thấy định hướng rõ
+
+Điểm cộng:
+- Có kinh nghiệm sales đa dạng qua nhiều ngành, biết quy trình từ tìm lead đến chốt đơn và CSKH sau bán
+- Tự nhận chịu được áp lực doanh số, chủ động trong công việc
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Có kinh nghiệm sales đa ngành (xe hơi, BĐS, thời trang), biết tìm kiếm và chăm sóc khách hàng
+- Định hướng Sale Logistics — lệch so với vị trí B2B Sales AI Support
+- Không có tiếng Anh (không đề cập), không có AI tools, không có tư duy số/hệ thống
+→ Không phù hợp
+
+
+==============================================
+VỊ TRÍ: Trợ lý số & AI cho CEO
+==============================================
+
+──────────────────────────────────────────────
+CV 3 — TRẦN NGUYỄN NGỌC HÙNG
+──────────────────────────────────────────────
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- MẠNH: Liệt kê AI tools trong phần Skills: Claude, Cursor, Gemini, etc — không chỉ biết tên, đây là công cụ làm việc hàng ngày của dev hiện đại
+- Biết dùng Cursor (AI code editor) cho thấy đã ứng dụng AI vào quy trình làm việc thực tế, không chỉ thử cho vui
+- GPA 7.3 UIT — học đủ chắc, không xuất sắc nhưng ổn, tập trung làm việc thực tế nhiều hơn điểm số
+- Đã có kinh nghiệm thực tế từ sớm (intern năm 2 đại học)
+
+Tín hiệu gắn bó lâu dài:
+- Định hướng: "React Developer" — thuần kỹ thuật frontend, chưa thấy tư duy vận hành doanh nghiệp
+- Không đề cập hứng thú với Salesforce, Zapier, Make, Notion, hay quy trình kinh doanh
+- CV và objective hoàn toàn tập trung vào UI/UX, code, design — chưa có dấu hiệu quan tâm đến ops/business
+
+Điểm cộng:
+- UIT (CNTT) — đúng ngành theo JD yêu cầu
+- Đã xây tool project management nội bộ tại NASANI — tín hiệu tư duy hệ thống nhỏ
+- Biết Python, SQL, Firebase — nền tảng backend/data cơ bản có thể dùng được
+- IELTS 5.5 (viết khi 16 tuổi), CV viết tiếng Anh tốt — giao tiếp quốc tế được
+- Tham gia tình nguyện (design team) — có trách nhiệm cộng đồng
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- IT student UIT, dùng AI tools thực tế (Claude, Cursor, Gemini) trong quy trình làm việc — tín hiệu AI mạnh nhất trong 3 CV hôm nay
+- Đã xây internal project management tool tại công ty thực tế — có tư duy hệ thống nhỏ
+- Định hướng thuần Frontend/React Developer, chưa thấy hứng thú với vận hành doanh nghiệp, Salesforce, hay quy trình ops
+→ Cần điền form để làm rõ (hỏi: bạn có hứng thú với việc tổ chức quy trình/dữ liệu kinh doanh không, hay chỉ muốn code? Bạn đã dùng AI để giải quyết bài toán thực tế nào ngoài việc code chưa?)
+
+
+──────────────────────────────────────────────
+CV 4 — NGUYỄN TRUNG TÍN
+──────────────────────────────────────────────
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- RẤT MẠNH và khác biệt hoàn toàn: Tin không chỉ dùng AI tools có sẵn mà đã tự XÂY AI — tích hợp SBERT-based chatbot cho health chatbot, xây ML model Random Forest để predict béo phì
+- Có mục "AI & Machine Learning" riêng trong Skills: Python, Random Forest, SBERT, NLP, Semantic Search, Text Processing — nền tảng kỹ thuật AI thực sự
+- Project "Dictionary-ChatboxAI" và "Personal Health Management System" đều tích hợp AI vào sản phẩm thực tế — không phải chỉ dùng API gọi là xong
+- GPA 3.3/4.0 (~8.25/10) tại ĐH Giao thông vận tải — học tốt, nền tảng kỹ thuật vững
+- CV viết hoàn toàn bằng tiếng Anh, rõ ràng, chuyên nghiệp — tư duy trình bày có hệ thống
+
+Tín hiệu gắn bó lâu dài:
+- Mục tiêu: "seeking a freshman Software Engineer position" — định hướng rõ ràng là SE, không phải ops/vận hành
+- Không có bất kỳ đề cập nào về Salesforce, Zapier, Make, Notion, Google Workspace hay quy trình kinh doanh
+- Toàn bộ CV là kỹ thuật: frontend, backend, AI/ML, database — chưa thấy tín hiệu quan tâm đến business ops
+
+Điểm cộng:
+- AI/ML kỹ thuật sâu nhất trong tất cả CV hôm nay — tự xây model thực sự (Random Forest, SBERT/NLP) không chỉ gọi API
+- Full-stack vững: ReactJS, Next.js, C#/.NET, Node.js, PostgreSQL, MongoDB, Azure — có thể xây tool nội bộ từ đầu đến cuối
+- Internship thực tế tại DUDI Software (6 tháng) — đã làm việc trong môi trường công ty thật
+- Sắp tốt nghiệp 8/2026 — có thể đi làm full-time sớm
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Đã tự xây AI/ML thực tế: SBERT chatbot + Random Forest ML model trong project cá nhân — nền tảng AI kỹ thuật sâu nhất trong các CV hôm nay
+- Full-stack vững (React, .NET, Python, PostgreSQL, Azure), internship 6 tháng tại công ty phần mềm, GPA 3.3/4.0
+- Định hướng thuần Software Engineer, không có tín hiệu hứng thú với vận hành doanh nghiệp, Salesforce hay quy trình ops
+→ Cần điền form để làm rõ (hỏi: bạn có muốn làm việc gần với vận hành kinh doanh và CEO không, hay mục tiêu vẫn là SE? Bạn có hứng thú với việc dùng kỹ năng AI/tech để giải quyết bài toán ops — quy trình, dữ liệu, tự động hóa — không chỉ xây sản phẩm tech?)

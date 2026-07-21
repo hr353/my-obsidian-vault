@@ -1,0 +1,427 @@
+========================================
+REVIEW CV — VỊ TRÍ: MT THƯ KÝ SỐ & HỖ TRỢ TUYỂN DỤNG
+Ngày review: 01/07/2026
+Tổng số CV: 1
+========================================
+
+CV 1 — LƯƠNG THỊ YẾN NHI
+nhiluong123nt@gmail.com | 0344 342 454 | Thủ Đức, TP.HCM
+SV Đại học Công nghệ TP.HCM (HUTECH) — Công nghệ phần mềm | 2022-nay
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Yếu/mờ — chỉ liệt kê ChatGPT trong mục kỹ năng, không có ví dụ cụ thể nào trong phần kinh nghiệm về việc đã dùng AI để hỗ trợ công việc (tuyển dụng, hành chính...).
+- Nền tảng CNTT (chuyên ngành Công nghệ phần mềm) là điểm cộng cho tư duy hệ thống/workflow, dù ngành học trái với yêu cầu chính của JD (QTNL/QTKD/Hành chính/Truyền thông) — theo tiêu chí đánh giá, trái ngành không phải lý do loại.
+- Tín hiệu chủ động học hỏi thể hiện qua việc duy trì hoạt động ngoại khóa liên tục từ năm nhất (CTV Khoa CNTT, CTV HUTECH IT Open Day, CTV Hỗ trợ Vận hành & Học vụ).
+
+Tín hiệu gắn bó lâu dài:
+- Đang là sinh viên (2022-nay), đúng đối tượng JD nhắm tới (sinh viên năm cuối/mới tốt nghiệp).
+- Nhân viên lễ tân tại Maison de Jane giữ được ~19 tháng (06/2023-01/2026) — tín hiệu kiên trì khá.
+- Cờ vàng cần làm rõ: thời gian thực tập tại Mebisoft (12/2025-04/2026) trùng lặp với thời gian làm lễ tân tại Maison de Jane (kết thúc 01/2026) — cần xác nhận có làm song song 2 nơi hay không, và lý do nghỉ việc ở cả hai gần như cùng lúc.
+
+Điểm cộng:
+- Kinh nghiệm tuyển dụng thực tế rất khớp JD: đăng tin, sàng lọc 800+ CV, liên hệ ứng viên, chuẩn bị hồ sơ tiếp nhận nhân sự mới tại Mebisoft.
+- Kinh nghiệm hành chính văn phòng và quản lý dữ liệu (cập nhật HRM nội bộ, theo dõi chấm công/nghỉ phép, quản lý hồ sơ giấy tờ) — khớp trực tiếp với mảng "Văn phòng số" của JD.
+- Có MOS (Word/Excel/PowerPoint) và Google Workspace — đáp ứng đúng tín hiệu cộng JD yêu cầu.
+- Từng làm vai trò hỗ trợ vận hành, sự kiện, hậu cần tại Khoa CNTT HUTECH — quen việc phối hợp đa bộ phận, không ngại việc giấy tờ/thực tế.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Thực tập hành chính nhân sự tại Mebisoft (12/2025-04/2026): tuyển dụng & onboarding, sàng lọc 800+ CV, cập nhật HRM nội bộ, hành chính văn phòng, hỗ trợ mua sắm.
+- Nhân viên lễ tân tại Maison de Jane (06/2023-01/2026, ~19 tháng): vận hành & CSKH, quản lý kho, hỗ trợ truyền thông sáng tạo.
+- SV năm cuối ngành CNTT (HUTECH), có MOS, Google Workspace, ChatGPT (mới ở mức liệt kê, chưa có ví dụ ứng dụng cụ thể).
+→ Cần điền form để làm rõ (mức độ dùng AI tool thực tế trong công việc; có làm song song 2 công việc trùng thời gian hay không, lý do nghỉ cả hai gần cùng lúc)
+
+========================================
+TÓM TẮT BATCH 01/07/2026 — MT THƯ KÝ SỐ & HỖ TRỢ TUYỂN DỤNG
+========================================
+
+Cần điền form làm rõ:
+  → LƯƠNG THỊ YẾN NHI — kinh nghiệm tuyển dụng/hành chính rất khớp JD, nhưng tín hiệu AI còn mờ và có khoảng trùng thời gian giữa 2 công việc cần xác nhận
+========================================
+
+
+========================================
+REVIEW CV — VỊ TRÍ: TRỢ LÝ SỐ & AI CHO CEO
+Ngày review: 01/07/2026
+Số CV: 5
+========================================
+
+
+CV 1 — PHẠM VĂN TIỆP
+Nguồn: TopCV | Email: phamvantiep2506@gmail.com | SĐT: 0899350459
+Trường: Nguyễn Tất Thành | GPA 3.34/4 | Ngành: CNTT – Trí tuệ nhân tạo | Dự kiến tốt nghiệp 2026
+Địa chỉ: An Nhơn, TP.HCM
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Chuyên sâu Deep Learning / Computer Vision: MobileNetV3, EfficientNetB0, ResNet50, TensorFlow/Keras/PyTorch
+- Có dùng Cursor (AI coding assistant) trong project cá nhân — tín hiệu nhỏ về adoption AI tools
+- Tham gia Kaggle competitions, GitHub active
+- Nhưng toàn bộ AI là model training thuần kỹ thuật, không có dấu hiệu dùng LLM/ChatGPT vào công việc thực tế
+
+Tín hiệu gắn bó lâu dài:
+- Objective chung chung: "seeking an AI opportunity" — không nêu định hướng dài hạn cụ thể
+- Không có dấu hiệu quan tâm vận hành doanh nghiệp, workflow, hay business context
+
+Điểm cộng:
+- GitHub + Kaggle profile public
+- Project cá nhân độc lập (tea leaf disease, 98% accuracy)
+- GPA ổn
+
+Cờ đỏ:
+- ĐỊNH HƯỚNG THUẦN KỸ THUẬT: toàn bộ CV là DL model, không có bất kỳ dấu hiệu nào về ops/BA/dashboard/automation workflow
+- Không mention bất kỳ tool nào trong JD yêu cầu: Salesforce, Base.vn, Google Workspace, Notion, Zapier
+- Objective nói rõ muốn "apply deep learning models" và "model deployment" — là ML Engineer, không phải Ops Assistant
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+* AI/ML student chuyên Deep Learning & Computer Vision, GPA 3.34, tốt nghiệp 2026
+* Toàn bộ profile là model training thuần kỹ thuật — không có tín hiệu ops, workflow, hay vận hành doanh nghiệp
+* Không mention Salesforce, Base.vn, Notion, Google Workspace, Zapier — các tool cốt lõi của vị trí
+→ Không phù hợp
+
+
+----------------------------------------
+
+
+CV 2 — VÕ THIÊN PHÚ (Thien-Phu Vo)
+Nguồn: CV trực tiếp | Email: phuvo05kid@gmail.com | SĐT: 0335 072 711
+Trường: FPT University | GPA 3.5/4 | Ngành: BS Artificial Intelligence | Năm 4
+Địa chỉ: TP.HCM
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- AI tools thực tế, không chỉ lý thuyết: RAG, Text-to-SQL, AI Agents, LLM-based Applications
+- Project "Talk-to-Dashboard": xây AI agent chuyển NL → SQL → data insights cho non-technical users — rất relevant với vị trí
+- AWS intern (SageMaker deployment), AI Intern VinSmart Future (LLM, automation workflows)
+- Đang học AIO 2025 chủ động, chưa dừng lại sau trường
+
+Tín hiệu gắn bó lâu dài:
+- Đang intern hiện tại (Apr 2026 – Present) — đang hoạt động, không gap
+- Định hướng rõ: AI Agents, RAG, LLMOps, MLOps — hướng đến practical AI solutions
+- Có nhiều layer kinh nghiệm (training, cloud, production intern)
+
+Điểm cộng:
+- Talk-to-Dashboard project: đúng tinh thần "biến dữ liệu rối thành insight hành động" trong JD
+- Inventory Optimization: tư duy business problem (retail ops, cost minimization)
+- Docker, Git, AWS — biết deploy không chỉ build
+- Python, SQL mạnh
+
+Điểm cần làm rõ:
+- Chưa thấy rõ tư duy vận hành doanh nghiệp (ops/SOP/workflow mapping)
+- Không mention Notion, Zapier, Make, Base.vn, Google Workspace
+- Kinh nghiệm vẫn thiên về engineering — cần hỏi xem có muốn làm ops assistant hay prefer ML/AI engineer role
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+* AI Engineer intern năm 4 FPT, GPA 3.5 — đang build thực tế: RAG, AI Agents, LLM-based apps
+* Project Talk-to-Dashboard (NL→SQL→business insights) fit trực tiếp với công việc vận hành dữ liệu trong JD
+* Cần làm rõ: ứng viên muốn hướng ops/CEO assistant hay ML engineer — CV thiên kỹ thuật nhưng có nền tốt
+→ Cần điền form để làm rõ
+
+
+----------------------------------------
+
+
+CV 3 — TRẦN NGỌC THÙY HIỀN (Tran Hien / #Hinn Tran)
+Nguồn: CV trực tiếp | Email: Tranngocthuyhien111@gmail.com
+Trường: FPT University | Ngành: Science in Artificial Intelligence | "Intern Applying"
+Địa chỉ: TP.HCM
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Kỹ thuật Computer Vision mạnh: EfficientNet, ResUNet, InceptionV3, ConvNeXt, DenseNet
+- Đang viết paper Q2 journal (Medical Image Classification & Segmentation)
+- Fluent English — tín hiệu học hỏi từ nguồn quốc tế
+
+Tín hiệu gắn bó lâu dài:
+- Không rõ — CV không nêu định hướng dài hạn
+- Tất cả projects đều ghi "Present" — đang chạy song song, không rõ độ cam kết
+
+Điểm cộng:
+- English mạnh
+- Kỹ thuật DL nghiêm túc (paper Q2)
+
+Cờ đỏ:
+- CV quá mỏng và thiếu thông tin: không có SĐT rõ, không có GPA, không có năm học cụ thể
+- Toàn bộ là research CV/DL thuần — không một dấu hiệu ops, dashboard, automation, business
+- Không có kinh nghiệm làm việc thực tế (tất cả là project/research, ghi "awaiting approval")
+- Không mention bất kỳ tool nào trong JD yêu cầu
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+* AI student FPT, chuyên Computer Vision research — đang viết paper Q2 về medical imaging
+* CV quá ngắn, thiếu thông tin liên lạc, GPA, năm học — khó đánh giá đầy đủ
+* Profile researcher thuần, không có dấu hiệu quan tâm vận hành doanh nghiệp hay AI ops
+→ Không phù hợp
+
+
+----------------------------------------
+
+
+CV 4 — VĂN HÀ MINH QUÂN (Quan Van)
+Nguồn: CV trực tiếp | Email: vanhaminhquan2406@gmail.com | SĐT: +84 794 997 905
+Trường: HUTECH University | GPA 3.72/4 | Ngành: BS Information Technology | 2022–2026
+Địa chỉ: TP.HCM | Website: pomaidb-web.vercel.app | GitHub: pomagrenate
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- AI tools thực tế và đa dạng: ChatGPT, Gemini, Prompt Engineering, AI Workflows, RAG, Structured JSON Output
+- Tích hợp LLM APIs vào sản phẩm thực: Po-Health (LLM extract/standardize messy data), Fixago (AI APIs for customer support automation)
+- Semantic search / organizational memory — khái niệm aligned với JD
+- Freelance liên tục từ 2023 đến nay — tự học, tự deploy, tự làm chủ
+
+Tín hiệu gắn bó lâu dài:
+- Freelance 3 năm liên tục (Jun 2023 – Present) — tính kiên trì và tự chủ cao
+- Có sản phẩm thực đang live (fixago.vn) — bám việc đến kết quả, không chỉ làm demo
+- Summary nêu rõ interest: "CEO-OS, organizational memory, internal UX, using AI to reduce manual work in real company operations" — align trực tiếp với vị trí
+- GPA 3.72 trong khi làm freelance song song
+
+Điểm cộng (match nhiều nhất với JD):
+- Base.vn Familiarity (JD yêu cầu)
+- Google Workspace
+- Notion
+- Workflow Mapping, Process Improvement, SOP Thinking
+- Internal UX, Dashboard Design
+- Làm việc với executive-level stakeholders (CrossTech PO Intern) — relevant với "trực tiếp với CEO"
+- Business Analysis: Requirement Gathering, User Flow Mapping, Stakeholder Communication
+- Hackathons: 3rd HDBank, 3rd IT Got Talent — tư duy build-under-pressure
+
+Điểm cần làm rõ:
+- CrossTech chỉ 5 tháng (Jul–Nov 2025) — cần hỏi lý do rời và mức độ gắn bó
+- Freelance nhiều project song song — cần clarify khả năng focus 1 role fulltime
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+* IT student HUTECH GPA 3.72, đang build sản phẩm thực (fixago.vn), freelance ops+AI từ 2023 — biết Base.vn, Notion, Google Workspace, AI Workflows, LLM APIs
+* Đã làm việc với executive stakeholders (PO Intern CrossTech), biết translate business goals thành workflows và technical tasks
+* Summary nêu đúng từ khóa JD: CEO-OS, organizational memory, internal UX, AI to reduce manual work
+→ Phù hợp
+
+
+----------------------------------------
+
+
+CV 5 — HOÀNG QUANG NHÂN (Quang Nhan Hoang)
+Nguồn: CV trực tiếp | Email: nhanhqse204283@fpt.edu.vn | SĐT: 096 556 1013
+Trường: FPT University | GPA 8.38/10 | Ngành: Artificial Intelligence | 2025–2028 (năm 1)
+Địa chỉ: TP.HCM | DOB: 20/09/2006 (19 tuổi)
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Profile kỹ thuật AI cực kỳ ấn tượng: 8 publications tại hội nghị quốc tế, quantum-classical ML
+- Project VZeDo: multi-agent RAG (FAISS+BM25, Cross-Encoder reranking, Reflexion) — kỹ thuật cao
+- Project FireQuan: Q1 journal pending — độ nghiêm túc research hiếm có với sinh viên năm 1
+- IELTS 6.0, Best Paper Presentation Tokyo — học hỏi liên tục, chuẩn quốc tế
+
+Tín hiệu gắn bó lâu dài:
+- Research Assistant AiTA Lab, VP AIoT Club — gắn bó với academic track
+- Long-term goal: "Become an AI Engineer capable of developing innovative AI solutions" — thiên về R&D
+- Đang năm 1 (2025–2028) — còn 2 năm học
+
+Cờ đỏ:
+- WRONG DIRECTION cho vị trí này: toàn bộ profile là researcher/AI engineer, không có dấu hiệu nào về ops, workflow, dashboard, vận hành doanh nghiệp
+- Không mention bất kỳ tool nào trong JD: Salesforce, Base.vn, Google Workspace, Notion, Zapier
+- Định hướng research rõ ràng — apply vào ops assistant role có thể là bước ngoặt không phù hợp
+- Đang năm 1, chưa có intern experience thực tế doanh nghiệp
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+* AI student năm 1 FPT, GPA 8.38, 8 publications quốc tế về quantum-classical ML — profile researcher xuất sắc
+* Kỹ thuật AI rất mạnh (multi-agent RAG, quantum hybrid models) nhưng hoàn toàn thiếu tín hiệu ops/vận hành doanh nghiệp
+* Định hướng rõ là AI Research Engineer — không fit với Trợ lý Số & AI cho CEO
+→ Không phù hợp
+
+
+========================================
+TÓM TẮT — TRỢ LÝ SỐ & AI CHO CEO (01/07/2026)
+========================================
+
+Phù hợp (1):
+  → Văn Hà Minh Quân — match tốt nhất: đúng skills (Base.vn, Notion, GWS, AI workflow), đúng tư duy (CEO-OS, ops, BA), có sản phẩm thực
+
+Cần điền form để làm rõ (1):
+  → Võ Thiên Phú — AI kỹ thuật mạnh, project relevant, nhưng cần clarify muốn ops hay ML engineer
+
+Không phù hợp (3):
+  → Phạm Văn Tiệp — ML Engineer thuần, không có tín hiệu ops/business
+  → Trần Ngọc Thùy Hiền — Researcher thuần, CV quá mỏng, thiếu thông tin
+  → Hoàng Quang Nhân — Researcher/AI Engineer xuất sắc nhưng wrong direction cho role này
+
+========================================
+
+
+========================================
+REVIEW CV — VỊ TRÍ: THƯ KÝ VĂN PHÒNG SỐ & HỖ TRỢ TUYỂN DỤNG
+Ngày review: 01/07/2026
+Tổng số CV: 6 (6 đọc được)
+========================================
+
+CV 1 — NGUYỄN THỊ KIỀU TRANG
+ntkieutrang2911@gmail.com | 0896447125
+SV tốt nghiệp ĐH Tôn Đức Thắng — Quản lý kinh doanh thể thao và tổ chức sự kiện
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Yếu — CV không nhắc đến bất kỳ AI tool nào (ChatGPT, Gemini...). Chỉ có Canva (thiết kế cơ bản) và MOS Word/Excel.
+- Tín hiệu học nhanh gián tiếp: đã trải qua 6 vị trí TTS/thực tập khác nhau trong ~2 năm, mỗi nơi học một mảng mới (truyền thông sự kiện, content SEO, hỗ trợ tuyển dụng).
+
+Tín hiệu gắn bó lâu dài:
+- Mờ — không có phần mục tiêu nghề nghiệp trong CV. Lịch sử làm việc là chuỗi thực tập ngắn hạn (2-3 tháng/nơi), có thể do lịch học nhưng không rõ định hướng dài hạn.
+
+Điểm cộng:
+- Đã có kinh nghiệm hỗ trợ tuyển dụng thực tế tại Việt Nam Booking: đăng tin, sàng lọc hồ sơ, liên hệ ứng viên, hướng dẫn hội nhập — match trực tiếp mảng "Hỗ trợ tuyển dụng" của JD.
+- Kỹ năng content + thiết kế hình ảnh (Canva) — phù hợp mảng "Truyền thông & vận hành nội bộ".
+- Trái ngành (thể thao & tổ chức sự kiện) — theo tiêu chí không phải lý do loại.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- SV mới tốt nghiệp TDTU, đã có kinh nghiệm thực tế hỗ trợ tuyển dụng (đăng tin, sàng lọc hồ sơ) và content/truyền thông tại nhiều tổ chức.
+- Không có tín hiệu AI cụ thể trong CV — chỉ dùng Canva và MOS Word/Excel.
+- Lịch sử việc làm là chuỗi thực tập ngắn hạn liên tục, chưa rõ định hướng gắn bó dài hạn.
+→ Cần điền form để làm rõ (mức độ dùng AI trong công việc, lý do các thực tập đều ngắn hạn, định hướng dài hạn với APlus)
+
+----------------------------------------
+
+CV 2 — TẠ THU THỦY TIÊN
+tien.ttt2275@gmail.com | 090 889 3431 | Q.7, TP.HCM | 24/12/1995
+ĐH Kinh tế TPHCM — Quản trị kinh doanh
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Không có — CV hoàn toàn không đề cập AI tool, Base.vn, Notion hay bất kỳ nền tảng số nào. Kỹ năng tự đánh giá MS Word/Excel và tiếng Anh đều ở mức "Cơ bản".
+- Đây là điểm yếu lớn vì JD yêu cầu BẮT BUỘC tư duy AI dù một chút.
+
+Tín hiệu gắn bó lâu dài:
+- Khá tốt — đang làm tại FE Credit từ 01/2024 đến hiện tại (2.5 năm), các công việc trước đó đều gắn bó 1 năm+ mỗi nơi. Mục tiêu ngắn hạn ghi rõ "trở thành Chuyên viên Hành Chính" — hướng phát triển rõ ràng trong ngành hành chính.
+
+Điểm cộng:
+- Kinh nghiệm hành chính - lễ tân rất dày và sát JD: quản lý chi phí hành chính, đặt phòng họp, quản lý hồ sơ/hợp đồng lao động, tổ chức sự kiện lễ/Tết, đặt vé máy bay/khách sạn.
+- Đã từng trực tiếp làm hỗ trợ tuyển dụng: soạn tin tuyển dụng, đăng tin online, lọc hồ sơ ứng viên, thực hiện quy trình phỏng vấn (tại Deborah và Nowfit) — match rất sát mảng "Hỗ trợ tuyển dụng" của JD.
+- Kinh nghiệm đã vượt khung 0-3 năm JD đề ra (~5-6 năm hành chính) nhưng đây không phải yếu tố loại.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- 5-6 năm kinh nghiệm hành chính - lễ tân liên tục, đã từng trực tiếp làm hỗ trợ tuyển dụng (đăng tin, lọc hồ sơ, phỏng vấn) — kinh nghiệm thực tế rất sát JD.
+- Công việc hiện tại ổn định 2.5 năm tại FE Credit, mục tiêu rõ ràng muốn lên Chuyên viên Hành chính.
+- Không có bất kỳ tín hiệu AI/công cụ số nào trong CV — cần hỏi trực tiếp mức độ sẵn sàng học AI, Base.vn, Google Workspace.
+→ Cần điền form để làm rõ (mức độ sẵn sàng học AI/công cụ số — đây là điều kiện bắt buộc của vị trí)
+
+----------------------------------------
+
+CV 3 — NGUYỄN PHẠM TRÚC LINH
+truclinhh309@gmail.com | 0938610534 | Phường Tân Sơn, TP.HCM | 30/09/2003
+Cử nhân Quốc tế học loại Giỏi (GPA 3.36/4.0) — ĐH Sư phạm TP.HCM
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Mạnh và cụ thể — "ứng dụng các công cụ AI để xử lý, đồng bộ và trực quan hóa dữ liệu báo cáo định kỳ cho Quản lý với độ chính xác 100%" (Trung tâm Anh ngữ BEME). Liệt kê hẳn "Ứng dụng công cụ AI và nền tảng số" trong mục kỹ năng chuyên môn.
+- Thành thạo Google Workspace, Google Appsheet — làm chủ hệ thống dữ liệu học vụ trên nền tảng số, hướng tới "lưu trữ không giấy tờ".
+- Tốt nghiệp loại Giỏi, các vai trò nối tiếp liên tục không có gap thời gian (Sở Ngoại vụ An Giang → NXB ĐH Sư phạm → Trung tâm BEME).
+
+Tín hiệu gắn bó lâu dài:
+- Rất mạnh — phần mục tiêu ghi rõ apply đúng vị trí "Thư Ký Văn Phòng Số & Hỗ Trợ Tuyển Dụng" và nêu cụ thể muốn "đồng hành cùng sự phát triển của A Plus" — cho thấy đã tìm hiểu kỹ công ty và vị trí trước khi ứng tuyển.
+- Có 2 người tham chiếu ghi rõ tên/chức vụ/SĐT/email — minh bạch, tự tin về thành tích đã nêu.
+
+Điểm cộng:
+- Kinh nghiệm cực kỳ sát cả 3 mảng của JD: Văn phòng số (quản trị tài sản, phân bổ cơ sở vật chất, hậu cần sự kiện tỷ lệ tham gia >70%), Hỗ trợ tuyển dụng (dự báo nhu cầu nhân sự >95%, hỗ trợ tuyển dụng, quản lý bảng công 30+ giáo viên), Truyền thông & vận hành nội bộ (xây quy trình phối hợp liên phòng ban giải quyết 100% xung đột nguồn lực).
+- Mọi thành tích đều có số liệu định lượng cụ thể (100%, 50%, >95%, >70%) — hiếm gặp ở ứng viên entry-level, cho thấy tư duy đo lường kết quả.
+- Kinh nghiệm hành chính ngoại giao tại Sở Ngoại vụ An Giang (quản lý con dấu, văn bản đi/đến, đối ngoại) — nền tảng quy chuẩn hành chính vững.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Ứng viên apply đúng chính xác vị trí, có kinh nghiệm sát cả 3 mảng công việc chính của JD (văn phòng số, hỗ trợ tuyển dụng, truyền thông nội bộ) với kết quả định lượng rõ ràng.
+- Đã ứng dụng AI thực tế để xử lý/đồng bộ/trực quan hóa dữ liệu, thành thạo Google Workspace và Appsheet — đúng tinh thần "văn phòng số".
+- Cử nhân loại Giỏi, không có gap thời gian giữa các vị trí, có người tham chiếu rõ ràng.
+→ Phù hợp
+
+----------------------------------------
+
+CV 4 — PHƯƠNG THÚY
+phamphuongthuy0508@gmail.com | 0368560296 | Tân Bình, TP.HCM | 05/08/2000
+ĐH Tôn Đức Thắng — Quan hệ lao động
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Không có — CV không đề cập bất kỳ AI tool, Base.vn hay Notion nào. Chứng chỉ tin học văn phòng (Word 2010, Excel 2016) đã cũ, TOEIC 600.
+
+Tín hiệu gắn bó lâu dài:
+- Tốt — mục tiêu dài hạn ghi rõ "Gắn bó lâu dài với công ty", "Trở thành chuyên viên nhân sự sau 1 năm làm việc" — định hướng phát triển trong ngành rõ ràng.
+- Lưu ý: mốc thời gian trong CV có phần mâu thuẫn/chưa rõ (mục học vấn ghi nhiều khoảng thời gian rời rạc 2018-2020, 2022-2024, 2024-2026 xen giữa; công việc thứ 2 ghi đến 06/2026 — cần làm rõ timeline thực tế).
+
+Điểm cộng:
+- Kinh nghiệm tuyển dụng - hành chính tại 2 công ty liên tục: tuyển dụng đa vị trí qua nhiều kênh (Jobsgo, TopCV, Zalo, Banner), quản lý hoạt động văn phòng, chấm công, tính lương, quản lý hồ sơ nhân sự/hợp đồng lao động — match tốt cả 2 mảng chính JD.
+- Ngành học Quan hệ lao động liên quan trực tiếp đến nhân sự.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Kinh nghiệm tuyển dụng - hành chính liên tục qua 2 công ty, phụ trách cả tuyển dụng đa kênh lẫn vận hành văn phòng (chấm công, tính lương, hồ sơ nhân sự).
+- Mục tiêu dài hạn thể hiện rõ mong muốn gắn bó và phát triển thành chuyên viên nhân sự.
+- Không có tín hiệu AI nào trong CV; timeline học vấn/công việc trong CV chưa rõ ràng, cần xác minh.
+→ Cần điền form để làm rõ (mức độ sẵn sàng học AI/công cụ số, làm rõ timeline học vấn và công việc)
+
+----------------------------------------
+
+CV 5 — LÊ THỊ NHÃ CHÂN
+lethinhachan18@gmail.com | 090 108 9182 | Nhà Bè, TP.HCM | 18/02/2002
+ĐH Cần Thơ — Công nghệ Thông tin, tốt nghiệp loại Xuất sắc (2020-2025)
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Gián tiếp — có nền tảng Công nghệ Thông tin (tốt nghiệp loại Xuất sắc), tự nhận "khả năng học hỏi nhanh và thích nghi với những thử thách mới", nhưng CV không nêu bất kỳ bằng chứng cụ thể nào về việc đã dùng AI tool trong công việc thực tế.
+
+Tín hiệu gắn bó lâu dài:
+- Có đề cập trong phần giới thiệu: "mong muốn được làm việc trong môi trường chuyên nghiệp để học hỏi và phát triển lâu dài" — tín hiệu tích cực nhưng chung chung, chưa gắn với APlus cụ thể.
+- Lưu ý: công việc hiện tại ghi đến 4/2026 (thời điểm nộp hồ sơ là 7/2026) — cần làm rõ đã nghỉ việc hay vẫn đang làm.
+
+Điểm cộng:
+- Kinh nghiệm hành chính nhân sự sát JD: chấm công, xử lý giấy tờ/đơn từ, soạn hợp đồng lao động, hỗ trợ tuyển dụng & quản lý hồ sơ nhân sự, thư ký cuộc họp, cấp phát đồng phục/thẻ nhân viên.
+- Nền tảng CNTT là lợi thế tiềm năng để tiếp cận nhanh các công cụ số (Base, Appsheet, AI) dù chưa có bằng chứng thực tế trong CV.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Tốt nghiệp CNTT loại Xuất sắc, có kinh nghiệm hành chính nhân sự thực tế gần 1 năm (chấm công, hợp đồng lao động, hỗ trợ tuyển dụng, thư ký cuộc họp).
+- Nền tảng kỹ thuật tốt nhưng CV chưa có bằng chứng cụ thể đã ứng dụng AI/công cụ số vào công việc.
+- Thời điểm nghỉ việc hiện tại (4/2026) sớm hơn ngày nộp hồ sơ (7/2026) — cần làm rõ lý do.
+→ Cần điền form để làm rõ (đã dùng AI/công cụ số nào trong công việc chưa; lý do nghỉ việc tại SUNGJIN)
+
+----------------------------------------
+
+CV 6 — PHẠM THỊ HUẾ CHÂN
+huechanpham@gmail.com | 0393466654 | Phường Bình Trưng, TP.HCM | 26/03/2001
+ĐH Văn Lang — Tài chính ngân hàng
+
+PHẦN 1 — PHÂN TÍCH:
+
+Tín hiệu AI & học hỏi:
+- Không có — CV hoàn toàn không đề cập AI, công cụ số, template hay checklist nào. Kỹ năng liệt kê thuần túy là giao tiếp/đàm phán/quản lý thời gian.
+
+Tín hiệu gắn bó lâu dài:
+- Mục tiêu nghề nghiệp hướng tiếp tục làm tư vấn/chăm sóc khách hàng tài chính — không liên quan và không thể hiện mong muốn chuyển hướng sang vai trò hành chính/thư ký văn phòng.
+
+Điểm cộng:
+- Không có điểm cộng rõ ràng liên quan đến JD. Kỹ năng đàm phán/giao tiếp có thể hữu ích cho mảng đón tiếp ứng viên nhưng không đủ bù đắp cho việc thiếu hoàn toàn kinh nghiệm hành chính, văn thư, quản lý hồ sơ.
+
+PHẦN 2 — NỘI DUNG COPY PASTE:
+- Toàn bộ kinh nghiệm là tư vấn tài chính/chăm sóc khách hàng cá nhân (Shinhan Finance, MB Bank) — không có bất kỳ kinh nghiệm hành chính, văn thư, tuyển dụng hay quản lý văn phòng nào.
+- Không có tín hiệu AI nào trong CV — vi phạm tiêu chí BẮT BUỘC của vị trí.
+- Mục tiêu nghề nghiệp tiếp tục hướng về tư vấn tài chính, không thể hiện mong muốn chuyển hướng sang thư ký văn phòng.
+→ Không phù hợp
+
+========================================
+TÓM TẮT BATCH 01/07/2026 — THƯ KÝ VĂN PHÒNG SỐ & HỖ TRỢ TUYỂN DỤNG
+========================================
+
+Phù hợp (mời phỏng vấn):
+  → NGUYỄN PHẠM TRÚC LINH — apply đúng vị trí, kinh nghiệm sát cả 3 mảng JD, có ứng dụng AI thực tế và kết quả định lượng rõ ràng
+
+Cần điền form làm rõ:
+  → TẠ THU THỦY TIÊN — kinh nghiệm hành chính/tuyển dụng rất dày và ổn định, nhưng thiếu hoàn toàn tín hiệu AI, cần xác nhận mức độ sẵn sàng học công cụ số
+  → PHƯƠNG THÚY — kinh nghiệm tuyển dụng-hành chính tốt, mục tiêu gắn bó rõ, nhưng không có tín hiệu AI và timeline CV chưa rõ ràng
+  → LÊ THỊ NHÃ CHÂN — nền CNTT tốt, kinh nghiệm hành chính nhân sự phù hợp, nhưng chưa có bằng chứng dùng AI thực tế, cần làm rõ lý do nghỉ việc
+  → NGUYỄN THỊ KIỀU TRANG — đã có kinh nghiệm hỗ trợ tuyển dụng và content thực tế, nhưng thiếu tín hiệu AI và lịch sử việc làm toàn thực tập ngắn hạn
+
+Không phù hợp:
+  → PHẠM THỊ HUẾ CHÂN — hoàn toàn trái ngành (tư vấn tài chính), không có kinh nghiệm hành chính/văn thư, không có tín hiệu AI, không thể hiện mong muốn chuyển hướng
+========================================
